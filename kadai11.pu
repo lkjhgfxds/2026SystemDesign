@@ -1,0 +1,34 @@
+@startuml
+left to right direction
+actor "学生" as student
+actor "教員" as teacher
+
+package el-Campus {
+  usecase "ログイン" as UC1
+  usecase "出席登録" as UC2
+  usecase "授業資料をダウンロード" as UC3
+  usecase "お知らせ確認" as UC4
+  usecase "課題提出" as UC5
+}
+
+package UNIVERSALPASSPORT {
+  usecase "履修登録" as UC6
+  usecase "時間割確認" as UC7
+  usecase "成績確認" as UC8
+}
+
+student --> UC1
+student --> UC2
+student --> UC3
+student --> UC4
+student --> UC5
+student --> UC6
+student --> UC7
+student --> UC8
+
+teacher --> UC1
+teacher --> UC2
+teacher --> UC3
+teacher --> UC4
+
+@enduml
